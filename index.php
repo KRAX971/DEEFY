@@ -9,7 +9,7 @@ use iutnc\deefy\action\DefaultAction;
 use iutnc\deefy\action\MyPlaylistsAction;
 use iutnc\deefy\action\DisplayPlaylistAction;
 use iutnc\deefy\action\AddPlaylistAction;
-use iutnc\deefy\action\AddPodcastTrackAction;
+use iutnc\deefy\action\AddTrackAction;
 
 
 session_start();
@@ -21,5 +21,5 @@ $dispatcher->addRoute('playlists', MyPlaylistsAction::class);
 $dispatcher->addRoute('default', DefaultAction::class);
 $dispatcher->addRoute('playlist', DisplayPlaylistAction::class);
 $dispatcher->addRoute('add-playlist', AddPlaylistAction::class);
-$dispatcher->addRoute('add-track', AddPodcastTrackAction::class);
+$dispatcher->addRoute('add-track', AddTrackAction::class);
 $dispatcher->run();
